@@ -9,7 +9,7 @@ I build **high-performance, low-latency, distributed backend systems** using Rus
 ## 🛠️ What I Work With
 
 **Core Languages & Technologies:**  
-Rust (async/await, tokio, actix-web, crossbeam, memory-safe concurrency), Java, SQL/PLSQL  
+Rust (async/await, tokio, actix-web, crossbeam, memory-safe concurrency), Java, Python, JavaScript, SQL/PLSQL  
 
 **Systems & Tools:**  
 Docker · Kubernetes · Kafka / Pulsar · Postgres / Oracle · Polars / DataFusion · CI/CD · Profiling & benchmarking (flamegraph, Criterion, perf)
